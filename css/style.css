@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: "Montserrat", Helvetica, sans-serif;    
+    text-align: center;
+    min-width: 1150px;
+}
+header {
+    position: relative;
+    z-index: 1;
+    padding: 0.5em;
+    background-color: antiquewhite;
+    border-bottom: 1px solid black;
+    box-shadow: 0 3px 5px black;
+}
+header h1, header h2 {
+    text-transform: uppercase;
+    font-weight: 400;
+    margin: 0.1em 0;
+}
+header h1 {
+    font-size: 3em;
+}
+header h2 {
+    font-size: 2.2em;
+}
+nav {
+    position: sticky;
+    top: 0;
+    padding: 1em;
+    background-color: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(4px);
+}
+nav li {
+    display: inline;
+    margin: 0.6em;
+}
+nav a, #to-top {
+    display: inline-block;
+    width: 12%;
+    padding: 0.2em;
+    border: 1px solid black;
+    border-radius: 2em;
+    text-decoration: none;
+    font-size: 1.4em;
+    background-color: antiquewhite;
+    box-shadow: 0 3px 5px black;
+}
+#to-top {
+    position: fixed;
+    bottom: 1em;
+    right: 2em;
+    z-index: 1;
+    min-width: 150px;
+}
+nav a:hover, #to-top:hover {
+    background-color: #fff5eb;
+}
+.arrow {
+    margin-right: 0.5em;
+}
+section {
+    width: 50%;
+    margin: 4em auto;
+    padding: 2em;
+    border: 3px solid black;
+    font-size: 1.2em;
+    line-height: 1.5;
+    background-color: #faf8f3;
+    box-shadow: 0 3px 5px black;
+}
+section h3 {
+    scroll-margin-top: 200px;
+    font-size: 1.6em;
+    margin-bottom: 1em;
+}
+section ul {
+    margin-top: 0.5em;
+    list-style-position: inside;
+    list-style-type: katakana;
+}
+section li {
+    margin: 0.5em 0;
+}
+section a:hover, section a code:hover {
+    color: gray;
+}
+code {
+    font-family: "Courier New", Courier, monospace;
+    border-radius: 0.2em;
+    padding: 0.2em;
+    background-color: antiquewhite;
+}
+strong {
+    font-weight: 500;
+}
+footer p {
+    font-size: 1.2em;
+    padding: 0.8em;
+    box-shadow: 0 -3px 5px black;
+    background-color: #faf8f3;
+}

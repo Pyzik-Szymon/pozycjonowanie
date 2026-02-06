@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Pyzik">
+    <title>Pozycjonowanie Elementów</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Pozycjonowanie Elementów</h1>
+        <h2>w CSS</h2>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#static">static</a></li>
+            <li><a href="#relative">relative</a></li>
+            <li><a href="#fixed">fixed</a></li>
+            <li><a href="#absolute">absolute</a></li>
+            <li><a href="#sticky">sticky</a></li>
+            <li><a href="#z-index">z-index</a></li>
+            <li><a href="https://ogladajanime.pl/anime/overflow" target="_blank">overflow</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <p>
+                Właściwość <code>position</code> pozwala na modyfikowanie ułożenia elementów na stronie internetowej.
+                Ma 5 możliwych wartości:
+            </p>
+
+            <ul>
+                <li><a href="#static"><code>static</code></a></li>
+                <li><a href="#relative"><code>relative</code></a></li>
+                <li><a href="#fixed"><code>fixed</code></a></li>
+                <li><a href="#absolute"><code>absolute</code></a></li>
+                <li><a href="#sticky"><code>sticky</code></a></li>
+            </ul>
+        </section>
+        <section>            
+            <h3 id="static"><code>position: static</code></h3>
+
+            <p>
+                Jest to <strong>domyślna</strong> wartość. Element statyczny jest umieszczany na stronie <strong>zgodnie z normalnym przepływem
+                dokumentu</strong>. Nie można zmienić jego pozycji za pomocą <code>top</code>, <code>bottom</code>, <code>left</code> lub
+                <code>right</code> oraz nie działa na niego <a href="#z-index"><code>z-index</code></a>.
+            </p>
+        </section>
+        <section>
+            <h3 id="relative"><code>position: relative</code></h3>
+
+            <p>
+                Tak jak przy <code>position: static</code>, element jest umieszczany na stronie zgodnie z normalnym przepływem dokumentu.
+                <strong>Można natomiast</strong> modyfikować jego pozycję za pomocą <code>top</code>, <code>bottom</code>, <code>left</code>
+                oraz <code>right</code>, co zmieni miejsce wyświetlenia elementu, <strong>lecz nie zmieni jego faktycznej pozycji na
+                stronie</strong> (inne elementy będą go traktowały tak, jakby dalej był w tym samym miejscu). Działa na niego
+                <a href="#z-index"><code>z-index</code></a>.
+            </p>
+        </section>
+        <section>
+            <h3 id="fixed"><code>position: fixed</code></h3>
+
+            <p>
+                Element z <code>position: fixed</code> zostaje <strong>wyciągnięty</strong> z normalnego przepływu dokumentu
+                i nie zajmuje żadnego miejsca na stronie. Zawsze znajduje się <strong>w tym samym miejscu</strong> okna przeglądarki.
+                Można modyfikować jego pozycję za pomocą <code>top</code>, <code>bottom</code>, <code>left</code> oraz <code>right</code>.
+                Działa na niego <a href="#z-index"><code>z-index</code></a>.
+            </p>
+        </section>
+        <section>
+            <h3 id="absolute"><code>position: absolute</code></h3>
+
+            <p>
+                Tak jak przy <code>position: fixed</code>, element zostaje wyciągnięty z normalnego przepływu dokumentu
+                i nie zajmuje żadnego miejsca na stronie. <code>position: absolute</code> różni się tym, że gdy
+                element znajdzie się w innym pozycjonowanym elemencie, będzie znajdował się zawsze
+                <strong>w tym samym miejscu względem tego elementu, a nie okna przeglądarki</strong>. Nie
+                zajmuje on miejsca na stronie, działa na niego <code>top</code>, <code>bottom</code>, <code>left</code>,
+                <code>right</code> oraz <a href="#z-index"><code>z-index</code></a>.
+            </p>
+        </section>
+        <section>
+            <h3 id="sticky"><code>position: sticky</code></h3>
+
+            <p>
+                Element z właściwością <code>position: sticky</code> zachowuje się tak samo jak element z właściwością
+                <code>position: relative</code> do momentu, w którym zacznie wychodzić za górny brzeg okna przeglądarki
+                (podczas scrollowania). Wtedy <strong>"przykleja" się do góry okna</strong> i tam zostaje dopóki jego oryginalne miejsce
+                znowu pojawi się na ekranie. "Przyklejenie" działa tylko wtedy, gdy element ma ustawioną pozycję za pomocą
+                <code>top</code>, <code>bottom</code>, <code>left</code> lub <code>right</code>.
+                <strong>Przykład: przyciski na górze strony</strong>.
+            </p>
+        </section>
+        <section>
+            <h3 id="z-index"><code>z-index</code></h3>
+
+            <p>
+                Właściwość <code>z-index</code> pozwala zdefiniować, <strong>w jakiej kolejności elementy będą się nakładać na siebie</strong>.
+                Jej wartość to dowolna liczba całkowita. Domyślna wartość to 0. <strong>Elementy o wyższym numerze będą zakrywały te o
+                niższym</strong>. Elementy o tym samym numerze będą się nakładać na siebie w kolejności ich występowania w dokumencie HTML
+                (ostatni na górze). Ustawienie wartości negatywnej sprawi, że element będzie się wyświetlał pod całą stroną,
+                w tym również pod tekstem. <code>z-index</code> działa tylko na elementy z <code>position</code> ustawionym na
+                <code>relative</code>, <code>fixed</code>, <code>absolute</code> lub <code>sticky</code>.
+            </p>
+        </section>
+        <section>    
+            <h3 id="overflow"><code>overflow</code></h3>
+            
+            <p>
+                <code>overflow</code> pozwala zarządzać treścią, która wystaje za brzegi danego elementu. Przy domyślnej wartości
+                <code>visible</code> treść wypływająca za brzegi <strong>normalnie się wyświetla</strong>. Natomiast przy wartości
+                <code>hidden</code> taka treść zostaje <strong>odcięta</strong> i jest <strong>niewidoczna</strong>. Ostatnia wartość
+                to <code>scroll</code>, która dodaje scrollbar pozwalający przewinąć przez wypływającą treść.
+
+            </p>
+        </section>
+    </main>
+    <a id="to-top" href="#"><span class="arrow">↑</span> do góry</a>
+    <footer>
+        <p>Autor: Szymon Pyzik</p>
+    </footer>
+</body>
+</html>
