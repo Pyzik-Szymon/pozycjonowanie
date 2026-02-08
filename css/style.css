@@ -50,7 +50,7 @@ nav a, #to-top {
 }
 #to-top {
     position: fixed;
-    bottom: 1em;
+    bottom: 3em;
     right: 2em;
     z-index: 1;
     min-width: 150px;
@@ -78,8 +78,6 @@ section h3 {
 }
 section ul {
     margin-top: 0.5em;
-    list-style-position: inside;
-    list-style-type: katakana;
 }
 section li {
     margin: 0.5em 0;
